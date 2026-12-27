@@ -1,2 +1,1 @@
 # Wynter-bot
-a
